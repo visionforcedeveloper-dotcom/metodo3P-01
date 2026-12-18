@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+*.local
+.kiro-probe.txt
+.probe*.txt
+.tools/
+node.exe.local
